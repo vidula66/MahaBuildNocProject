@@ -79,7 +79,7 @@ try{
 
     $mail->Username = 'vidulayeole66@gmail.com';
 
-    $mail->Password = 'vvxcdbzwfypkyfjw';
+    $mail->Password = 'YOUR_APP_PASSWORD';
 
     $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
 
